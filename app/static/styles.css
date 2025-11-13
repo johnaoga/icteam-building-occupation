@@ -1,0 +1,15 @@
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; background: #f7f7f7; }
+.container { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.nav { background: #111827; color: white; }
+.nav .brand { color: white; text-decoration: none; margin-right: 16px; }
+.form label { display: block; margin-bottom: 12px; }
+.form input, .form select { padding: 8px; width: 280px; }
+button { padding: 8px 12px; }
+.floor { border-collapse: separate; border-spacing: 6px; width: 100%; margin-bottom: 24px; }
+.floor .cell { height: 60px; text-align: center; vertical-align: middle; color: #111; border-radius: 6px; }
+.floor .xy { background: rgba(255,255,255,.7); display: inline-block; padding: 2px 6px; border-radius: 4px; font-weight: 600; }
+.empty { padding: 16px; color: #6b7280; }
+.flashes { list-style: none; padding: 0; }
+.flash { padding: 8px 12px; margin: 8px 0; border-radius: 6px; }
+.flash.danger { background: #fee2e2; color: #991b1b; }
+.filters { display: flex; gap: 12px; align-items: end; margin-bottom: 16px; }
